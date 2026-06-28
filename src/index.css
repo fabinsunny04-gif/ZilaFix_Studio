@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-50: #ebf9f5;
+  --color-brand-100: #d1f1e8;
+  --color-brand-200: #a3e3d1;
+  --color-brand-300: #71d0b7;
+  --color-brand-400: #42be9f;
+  --color-brand-500: #0ab68b;
+  --color-brand-600: #089b78;
+  --color-brand-700: #077d62;
+  --color-brand-800: #05624e;
+  --color-brand-900: #045041;
+  
+  --color-primary: var(--color-brand-500);
+  --color-accent: #F59E0B;
+  --color-danger: #DC2626;
+  --color-surface: #FFFFFF;
+  --color-background: #F8FAFC;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.map-container {
+  width: 100%;
+  height: 100%;
+}
