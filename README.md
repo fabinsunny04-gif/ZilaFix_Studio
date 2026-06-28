@@ -1,11 +1,11 @@
 <div align="center">
   <img src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" alt="ZilaFix Banner" width="800" />
   
-  # ZilaFix
+  # ZilaFix.AI
   **The Hyperlocal Civic Resolution Platform**
 </div>
 
-ZilaFix is a comprehensive, full-stack platform designed to empower communities to report local issues, while providing municipalities with the tools they need to efficiently track, triage, and resolve them. Built during the Vibe2Ship hackathon, ZilaFix bridges the gap between citizens and local government through AI-powered reporting pipelines and a gamified civic engagement system.
+ZilaFix.AI is a comprehensive, full-stack platform designed to empower communities to report local issues, while providing municipalities with the tools they need to efficiently track, triage, and resolve them. Built during the Vibe2Ship hackathon, ZilaFix.AI bridges the gap between citizens and local government through AI-powered reporting pipelines and a gamified civic engagement system.
 
 ## ✨ Core Features
 
@@ -66,4 +66,4 @@ npm run start
 ```
 
 ## 🤝 Contribution
-ZilaFix was built as a hackathon project. Feel free to explore the code, fork the repository, and submit pull requests if you wish to expand its capabilities.
+ZilaFix.AI was built as a hackathon project. Feel free to explore the code, fork the repository, and submit pull requests if you wish to expand its capabilities.
